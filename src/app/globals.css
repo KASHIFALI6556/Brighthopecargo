@@ -1,0 +1,15 @@
+@import '@fontsource/noto-naskh-arabic/arabic-400.css';
+@import '@fontsource/noto-naskh-arabic/arabic-700.css';
+@import '@fontsource/noto-nastaliq-urdu/arabic-400.css';
+@import '@fontsource/noto-nastaliq-urdu/arabic-700.css';
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html { -webkit-text-size-adjust: 100%; }
+body { @apply bg-white text-navy-900 antialiased; }
+html[lang='ur'] body { font-family: theme('fontFamily.urdu'); line-height: 1.9; }
+html[lang='ar'] body { font-family: 'Noto Naskh Arabic', theme('fontFamily.sans'); line-height: 1.7; }
+:focus-visible { outline: 2px solid theme('colors.royal.400'); outline-offset: 2px; }
+dialog { margin: auto; }
